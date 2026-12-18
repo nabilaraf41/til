@@ -14,3 +14,4 @@ Today I Learned: small things I run into while building stuff. Short notes, one 
 ## github
 - [List every file in a GitHub repo without cloning it](github/list-every-file-in-a-repo.md)
 - [Stars don't mean a repo is alive](github/stars-dont-mean-alive.md)
+- [CI checkouts only have one commit](github/ci-needs-full-history.md)
