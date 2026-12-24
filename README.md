@@ -13,6 +13,7 @@ Today I Learned: small things I run into while building stuff. Short notes, one 
 - [A plain `in` check before a regex](python/in-beats-regex-on-huge-lines.md)
 - [A date regex checks the shape, not the date](python/regex-shape-not-meaning.md)
 - [Write a pass mark as a ratio, not a number](python/pass-mark-as-ratio.md)
+- [`$` lets a newline through](python/dollar-allows-a-newline.md)
 
 ## github
 - [List every file in a GitHub repo without cloning it](github/list-every-file-in-a-repo.md)
