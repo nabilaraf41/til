@@ -24,3 +24,6 @@ Today I Learned: small things I run into while building stuff. Short notes, one 
 ## web
 - [SVG rotate + transform-origin moves the pivot twice](web/svg-rotate-twice.md)
 - [fetch doesn't fail on a 401 or a 500](web/fetch-does-not-fail-on-401.md)
+
+## video
+- [ffmpeg: clips made from JPG and PNG frames can differ in colour](video/jpg-and-png-frames-differ-in-colour.md)
