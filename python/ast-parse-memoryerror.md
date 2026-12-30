@@ -24,4 +24,6 @@ If the files aren't yours, catch these too:
 except (SyntaxError, ValueError, MemoryError, RecursionError):
 ```
 
+It also depends on where you run it. The same file parsed fine on Python 3.14 on Linux, and then my own recursive function hit a `RecursionError` walking through the tree. So put the code that uses the tree inside the `try` too, not only `ast.parse`.
+
 Generated code is where you'd meet this, not code people write by hand.
