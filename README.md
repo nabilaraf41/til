@@ -16,6 +16,7 @@ Today I Learned: small things I run into while building stuff. Short notes, one 
 - [`$` lets a newline through](python/dollar-allows-a-newline.md)
 - [Put the optional spaces inside the "not followed by"](python/lookahead-after-star.md)
 - [Read files people edit on Windows with `utf-8-sig`](python/utf-8-sig-for-notepad-files.md)
+- [`ast.parse` can raise MemoryError on a tiny file](python/ast-parse-memoryerror.md)
 
 ## github
 - [List every file in a GitHub repo without cloning it](github/list-every-file-in-a-repo.md)
