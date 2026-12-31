@@ -17,6 +17,7 @@ Today I Learned: small things I run into while building stuff. Short notes, one 
 - [Put the optional spaces inside the "not followed by"](python/lookahead-after-star.md)
 - [Read files people edit on Windows with `utf-8-sig`](python/utf-8-sig-for-notepad-files.md)
 - [`ast.parse` can raise MemoryError on a tiny file](python/ast-parse-memoryerror.md)
+- [A script that gets killed can lose its output](python/killed-script-prints-nothing.md)
 
 ## github
 - [List every file in a GitHub repo without cloning it](github/list-every-file-in-a-repo.md)
