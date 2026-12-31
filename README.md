@@ -23,6 +23,7 @@ Today I Learned: small things I run into while building stuff. Short notes, one 
 - [List every file in a GitHub repo without cloning it](github/list-every-file-in-a-repo.md)
 - [Stars don't mean a repo is alive](github/stars-dont-mean-alive.md)
 - [CI checkouts only have one commit](github/ci-needs-full-history.md)
+- [Git Bash turns `/take` into a Windows path](github/git-bash-changes-a-slash.md)
 
 ## web
 - [SVG rotate + transform-origin moves the pivot twice](web/svg-rotate-twice.md)
